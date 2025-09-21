@@ -1,0 +1,79 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT 10 PYTHON</title>
+<style>
+    body {
+        background-image: url(https://i.pinimg.com/1200x/76/db/4e/76db4edf8b831d991ebae8cd9a02f7ce.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+    }
+</style>
+</head>
+<!-- Business Info Section -->
+ <body class="container mt-4">
+     <div class="text-center text-white p-3 rounded" style="background-color: rgb(154, 33, 246); box-shadow:0 4px 12px rgba(102, 86, 250, 0.968) ;">
+<center><img src="https://i.pinimg.com/1200x/c1/f2/e2/c1f2e2d4c3cc161efd063f305f6fbfec.jpg" width="100" class="rounded-circle" />
+    </center>
+        <h1 id="storeName"></h1>
+        <p id="ownerName"></p>
+         <p id="yearFounded"></p>
+    </div>
+
+    <!--Products and Pricelist (Outside the box)-->
+<div class="mt-4">
+  <h3>Menu Pricelist</h3>
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>Product</th>
+        <th>Price (₱)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td id="product0"></td>
+        <td id="price0"></td>
+      </tr>
+      <tr>
+        <td id="product1"></td>
+        <td id="price1"></td>
+      </tr>
+      <tr>
+        <td id="product2"></td>
+        <td id="price2"></td>
+      </tr>
+      <tr>
+        <td id="product3"></td>
+        <td id="price3"></td>
+      </tr>
+       <td id="product4"></td>
+        <td id="price4"></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p id="dineStatus"></p>
+ 
+</body> 
+
+<body>
+    <!--Calculator-->
+<center><br>
+    <input type="text" id="input1" placeholder="Enter a number"> <br/>
+        <input type="text" id="input2" placeholder="Enter a number"> <br/>
+    <button type="submit" py-click="adding_numbers">Solve</button> <br/>
+
+    <div id="output1"></div>
+      <script type="py" src="main.py"></script>
+      </center>
+</body> 
+
+
+
+</html>
